@@ -1,0 +1,15 @@
+# Only the scientific analysis package is tracked in this repository.
+# Everything else in src/ (older scripts, notebooks) stays local.
+/*
+!/.gitignore
+!/pd_progression/
+!/run_pd_progression.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Never commit patient data or run outputs
+*.csv
+*.xlsx
+*.pkl
